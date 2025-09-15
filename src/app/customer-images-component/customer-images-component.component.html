@@ -1,0 +1,9 @@
+<input type="file" (change)="onFileSelected($event)" multiple />
+
+<div *ngIf="images.length > 0">
+  <ngb-carousel *ngIf="images.length">
+    <ng-template ngbSlide *ngFor="let img of images">
+      <img [src]="img" class="d-block w-100" />
+    </ng-template>
+  </ngb-carousel>
+</div>
